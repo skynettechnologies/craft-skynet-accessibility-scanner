@@ -1,0 +1,25 @@
+{
+  "name": "skynettechnologies/craft-skynet-accessibility-scanner",
+  "description": "Scan, monitor, and identify website accessibility issues across WCAG 2.0, 2.1, 2.2, ADA, Section 508, EN 301 549, UK Equality Act, Australian DDA, and Canada ACA. Get simple issue highlights with recommended fixes.",
+  "type": "craft-plugin",
+  "keywords": ["accessibility scanner","accessibility monitor","accessibility checker","scanning and monitoring","accessibility","WCAG","ATAG","ADA","Section 508","Australian DDA","European EAA EN 301 549","UK Equality Act (EA)","Israeli Standard 5568","accessibility compliance","disability friendly site","accessibility rules","web accessibility","compliance","WCAG 2.1","web accessibility widget","accessibility widget","accessibility plugin","web accessibility plugin","digital accessibility plugin","digital accessibility widget","web accessibility compliance","digital accessibility compliance","accessibe alternative","userways alternative","accessible website","California Unruh","Ontario AODA","Canada ACA","German BITV","France RGAA","Brazilian Inclusion Law (LBI 13.146/2015)","Spain UNE 139803:2012","JIS X 8341 (Japan)","Italian Stanca Act","Switzerland DDA"],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Skynet Technologies USA LLC"
+    }
+  ],
+  "require": {
+    "craftcms/cms": "^5.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "skynettechnologies\\craftskynetaccessibilityscanner\\": "src/"
+    }
+  },
+  "extra": {
+    "name": "Skynet Accessibility Scanner",
+    "handle": "craft-skynet-accessibility-scanner",
+    "class": "skynettechnologies\\craftskynetaccessibilityscanner\\CraftSkynetAccessibilityScanner"
+  }
+}
